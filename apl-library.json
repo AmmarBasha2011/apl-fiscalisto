@@ -1,20 +1,20 @@
 {
-  "name": "fiscalisto",
-  "package": "fiscalisto",
-  "version": "1.0.0",
-  "title": "مكتبة fiscalisto — مكتبة fiscalisto للغة APL للغة APL",
-  "description": "مكتبة fiscalisto للغة APL. كلمات عربية للغة APL تلف حزمة fiscalisto.",
-  "entry": "fiscalisto_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fiscalisto"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fiscalisto"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fiscalisto"
+ "name": "fiscalisto",
+ "package": "fiscalisto",
+ "version": "1.0.0",
+ "title": "مكتبة fiscalisto للغة APL",
+ "description": "مكتبة fiscalisto للغة APL. كلمات عربية للغة APL تلف حزمة fiscalisto.",
+ "entry": "fiscalisto_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fiscalisto"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fiscalisto"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fiscalisto"
 }
