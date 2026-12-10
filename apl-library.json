@@ -3,7 +3,7 @@
  "package": "fiscalisto",
  "version": "1.0.0",
  "title": "مكتبة fiscalisto للغة APL",
- "description": "مكتبة fiscalisto للغة APL. كلمات عربية للغة APL تلف حزمة fiscalisto.",
+ "description": "الفواتير الإلكترونية المكسيكية CFDI بأسماء عربية: إغلاق أوامر الشراء والبيع.",
  "entry": "fiscalisto_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
